@@ -4,7 +4,7 @@ const {spawnSync}=require('node:child_process');
 const {describe}=require('../src/flow');
 const {parse}=require('../src/sequence');
 const {render}=require('../src/render');
-const {address,inspect}=require('../src/repository');
+const {address,inspect,expressDemo}=require('../src/repository');
 const {create,decode,context}=require('../src/intelligence');
 
 function routes(input) {
@@ -44,6 +44,33 @@ test('repository inputs are restricted to github.com project roots',()=>{
 });
 
 const repoURL='https://github.com/example/widget';
+test('Express preview is bilingual and all five source links target the same commit',()=>{
+  const english=expressDemo(),chinese=expressDemo(true);
+  assert.equal(english.kind,'snapshot');
+  assert.match(english.revision,/^[a-f0-9]{40}$/);
+  assert.deepEqual(english.refs,chinese.refs);
+  assert.deepEqual(english.refs.map(r=>r.line),[599,605,38,166,177]);
+  for(const ref of english.refs) {
+    assert.equal(ref.href,'https://github.com/expressjs/express/blob/'+english.revision+'/'+ref.path+'#L'+ref.line);
+  }
+  for(const demo of [english,chinese]) {
+    const doc=parse(demo.source);
+    assert.equal(doc.messages.length,5);
+    assert.deepEqual(doc.nodes.map(n=>n.name),['App','HTTP','Router']);
+  }
+  assert.match(english.source,/Dispatch through router/);
+  assert.match(chinese.source,/将请求交给路由/);
+});
+
+test('real analysis of the example URL still uses the fetched files',async()=>{
+  const flow=await inspect('https://github.com/expressjs/express',{fetcher:async url=>
+    url.includes('/git/trees/')?Response.json({tree:[{type:'blob',path:'main.js',size:40}]}):
+      new Response('function main() {\n  loadData();\n  saveResult();\n}')});
+  assert.equal(flow.kind,'operations');
+  assert.match(flow.source,/saveResult/);
+  assert.equal(flow.refs.length,2);
+  assert.ok(flow.refs.every(r=>r.path==='main.js'));
+});
 function fake(files,requested=[]) {
   return async (url,options)=>{
     assert.equal(options.credentials,'omit');
