@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Seqbeam · Animate a project</title>
+  <meta name="description" content="Turn descriptions, public GitHub repositories and Mermaid diagrams into editable SVG animations.">
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="studio.css">
+  <script defer src="src/sequence.js"></script>
+  <script defer src="src/objects.js"></script>
+  <script defer src="src/render.js"></script>
+  <script defer src="src/examples.js"></script>
+  <script defer src="src/flow.js"></script>
+  <script defer src="src/repository.js"></script>
+  <script defer src="src/intelligence.js"></script>
+  <script defer src="src/studio.js"></script>
+  <script defer src="src/compose.js"></script>
+</head>
+<body>
+<header>
+  <nav>
+    <div class="brand"><img src="mark.svg" width="34" height="34" alt="">Seqbeam</div>
+    <a class="project" href="https://github.com/bjmla/seqbeam" target="_blank" rel="noopener noreferrer" data-i="project">View on GitHub</a>
+    <button id="language">中文</button>
+    <button id="help" data-i="syntax">Syntax</button>
+    <button id="export" class="primary">
+      <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+      <span data-i="export">Export SVG</span>
+    </button>
+  </nav>
+</header>
+<main>
+  <div class="intro">
+    <div>
+      <h1 data-i="title">Animate a project</h1>
+      <p data-i="summary">Describe a flow or paste a public GitHub URL. Edit the steps and export a looping SVG.</p>
+    </div>
+    <label class="picker"><span data-i="example">Example</span>
+      <select id="example">
+        <option value="cache" data-i="cache">Cache miss</option>
+        <option value="agent" data-i="agent">AI tool call</option>
+        <option value="order" data-i="order">Checkout · 中文</option>
+        <option value="custom" data-i="custom" hidden>Custom</option>
+      </select>
+    </label>
+  </div>
+  <form class="composer" id="composer">
+    <div class="modebar">
+      <button type="button" id="proseMode" aria-pressed="true" data-i="prose">Description</button>
+      <button type="button" id="repoMode" aria-pressed="false">
+        <svg viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M6 8v8m0-1c0-5 12 1 12-6"/></svg>GitHub
+      </button>
+      <select id="engine" data-label="engine">
+        <option value="rules" data-i="rules">Local rules</option>
+        <option value="browser" data-i="browser">Browser AI</option>
+        <option value="ollama">Ollama</option>
+      </select>
+    </div>
+    <div class="draftarea">
+      <textarea id="prompt" rows="2" maxlength="4000" data-label="prose" spellcheck="false"></textarea>
+      <input id="repo" type="text" maxlength="300" inputmode="url" aria-label="GitHub URL" placeholder="https://github.com/expressjs/express" spellcheck="false" hidden>
+      <button class="primary" id="generate" type="submit">
+        <svg viewBox="0 0 24 24"><path d="M6 4l13 8-13 8z"/></svg>
+        <span data-i="generate">Generate</span>
+      </button>
+      <button type="button" id="cancel" data-i="cancel" hidden>Cancel</button>
+    </div>
+    <div class="draftfoot">
+      <button type="button" id="try" data-i="sample">Use sample</button>
+      <input type="text" id="model" aria-label="Ollama model" placeholder="qwen3:8b" maxlength="100" hidden>
+      <span id="hint"></span>
+    </div>
+    <div id="feedback" role="status" hidden></div>
+  </form>
+  <div id="report" hidden>
+    <strong id="origin"></strong>
+    <span id="notice"></span>
+    <details id="proof" hidden>
+      <summary data-i="proof">Check sources</summary>
+      <ol id="evidence"></ol>
+    </details>
+  </div>
+  <div class="workspace">
+    <section class="player" id="player">
+      <div id="view"></div>
+      <div class="transport">
+        <button id="back" data-label="prev"><svg viewBox="0 0 24 24"><path d="M5 5v14M19 5 8 12l11 7Z"/></svg></button>
+        <button id="toggle" data-label="pause"><svg viewBox="0 0 24 24"><path id="glyph" d="M8 6v12M16 6v12"/></svg></button>
+        <button id="next" data-label="next"><svg viewBox="0 0 24 24"><path d="M19 5v14M5 5l11 7-11 7Z"/></svg></button>
+        <input id="seek" type="range" min="0" max="1000" value="0" data-label="seek">
+        <select id="speed" data-label="speed"><option>0.5×</option><option selected>1×</option><option>1.5×</option><option>2×</option></select>
+        <button id="still" data-label="still"><svg viewBox="0 0 24 24"><path d="M3 7h5l2-3h4l2 3h5v13H3z"/><circle cx="12" cy="13" r="4"/></svg></button>
+        <button id="expand" data-label="expand" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></button>
+      </div>
+    </section>
+    <section class="source">
+      <div class="bar">
+        <h2><svg viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg>Mermaid</h2>
+        <button id="open" data-i="open">Open file</button>
+        <input id="file" type="file" accept=".mmd,.mermaid,.txt" hidden>
+        <button id="save" data-label="save"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></button>
+      </div>
+      <div class="editor">
+        <pre id="gutter" aria-hidden="true"></pre>
+        <textarea id="source" aria-label="Mermaid" spellcheck="false" autocomplete="off" autocapitalize="off" wrap="off"></textarea>
+      </div>
+      <div class="status">
+        <span id="status" role="status"></span>
+        <button id="undo" hidden data-i="undo">Restore edit</button>
+      </div>
+    </section>
+  </div>
+  <section class="transcript">
+    <div class="bar">
+      <h2 data-i="log">Messages</h2>
+      <button id="copy" data-i="copy">Copy Markdown</button>
+    </div>
+    <div id="rows"></div>
+  </section>
+  <footer><span data-i="privacy">Your edits stay in this tab. GitHub mode reads public files from GitHub.</span>
+    <a href="https://github.com/bjmla/seqbeam" target="_blank" rel="noopener noreferrer">GitHub · MIT</a>
+  </footer>
+</main>
+<dialog id="guide">
+  <form method="dialog">
+    <div class="bar"><h2 data-i="syntax">Syntax</h2><button data-i="close">Close</button></div>
+    <p data-i="guide"></p>
+    <pre>sequenceDiagram
+    actor User
+    participant S as Shop
+    User-&gt;&gt;S: Place order
+    S-&gt;&gt;S: Save
+    S--&gt;&gt;User: Confirmed</pre>
+    <p data-i="limits"></p>
+    <p data-i="keys"></p>
+  </form>
+</dialog>
+<dialog id="markdown">
+  <form method="dialog">
+    <div class="bar"><h2>Markdown</h2><button data-i="close">Close</button></div>
+    <textarea readonly aria-label="Markdown"></textarea>
+  </form>
+</dialog>
+</body>
+</html>
