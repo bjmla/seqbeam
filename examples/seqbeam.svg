@@ -1,0 +1,288 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="beam-title beam-desc" text-anchor="middle" fill="#2d3142" font-family="system-ui, sans-serif">
+    <title id="beam-title">Paste a GitHub URL</title>
+    <desc id="beam-desc">User → Seqbeam: Paste a GitHub URL
+Seqbeam → GitHub: Read the project tree and selected files
+GitHub → Seqbeam: Return documentation and source
+Seqbeam → Editor: Build an editable Mermaid draft
+User → Editor: Review steps and file references
+Editor → Renderer: Render the sequence
+Renderer → User: Download the animated SVG</desc>
+    <defs>
+      <linearGradient id="sb-lid" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e6edf5"/></linearGradient><linearGradient id="sb-front" x2="0.35" y2="1"><stop offset="0" stop-color="#eef3f9"/><stop offset="1" stop-color="#c7d3e2"/></linearGradient><linearGradient id="sb-side" x2="0.35" y2="1"><stop offset="0" stop-color="#b0bfd1"/><stop offset="1" stop-color="#8294ad"/></linearGradient><linearGradient id="sb-steel" x2="1" y2="0"><stop offset="0" stop-color="#b1c0d3"/><stop offset="0.25" stop-color="#f8fbfe"/><stop offset="0.5" stop-color="#e1e9f1"/><stop offset="0.75" stop-color="#9aacc1"/><stop offset="1" stop-color="#7488a1"/></linearGradient><linearGradient id="sb-motor" x2="0.35" y2="1"><stop offset="0" stop-color="#8ea0b7"/><stop offset="0.5" stop-color="#eff5fb"/><stop offset="1" stop-color="#8297ae"/></linearGradient><linearGradient id="sb-jacket" x2="0.35" y2="1"><stop offset="0" stop-color="#536780"/><stop offset="1" stop-color="#26374e"/></linearGradient><radialGradient id="sb-orb" cx=".3" cy=".2" r=".85"><stop stop-color="#fff"/><stop offset=".6" stop-color="#e0e9f2"/><stop offset="1" stop-color="#99abc1"/></radialGradient><radialGradient id="sb-shadow"><stop stop-color="#1c314f" stop-opacity=".26"/><stop offset="1" stop-color="#1c314f" stop-opacity="0"/></radialGradient>
+      <marker id="sb-tip" viewBox="0 0 14 14" refX="12" refY="7" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1 13 7 1 13 4 7Z" fill="#bf4520"/></marker>
+      <pattern id="sb-grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#d7dee5"/></pattern>
+    </defs>
+    <style>
+      @keyframes beamStep { 0% {opacity:1} 14.28571% {opacity:0} 100% {opacity:0} }
+      .beam-frame{opacity:0;animation:beamStep 14s steps(1,end) infinite;animation-delay:var(--delay)}
+      @keyframes beamTravel{0%{offset-distance:0%;opacity:0}1.28571%{offset-distance:0%;opacity:0;animation-timing-function:cubic-bezier(.51,.025,.46,.98)}2.28571%{opacity:1}9.71429%{opacity:1}10.85714%{offset-distance:100%;opacity:0}14.28571%{offset-distance:100%;opacity:0}}
+      @keyframes sbInk{0%{stroke-dashoffset:1000}1.28571%{stroke-dashoffset:1000;animation-timing-function:cubic-bezier(.51,.025,.46,.98)}10.85714%{stroke-dashoffset:0}14.28571%{stroke-dashoffset:0}}
+      @keyframes sbPulse{0%{opacity:0;transform:scale(.55)}8.85714%{opacity:0;transform:scale(.55)}10.42857%{opacity:.88}13.85714%{opacity:0;transform:scale(1.17)}14.28571%{opacity:0}}
+      @keyframes sbText{0%{opacity:1;transform:translateY(4px)}1.35714%{opacity:1;transform:translateY(0)}13.42857%{opacity:1;transform:translateY(0)}14.28571%{opacity:.9;transform:translateY(-2px)}}
+      @keyframes sbRail{0%{opacity:1}12.85714%{opacity:1}14.28571%{opacity:.84}}
+      .sb-cube{offset-rotate:0deg;offset-anchor:0 0;offset-position:0 0;animation:beamTravel 14s linear infinite}
+      .sb-ink{animation:sbInk 14s linear infinite}
+      .sb-pulse{animation:sbPulse 14s linear infinite;animation-delay:var(--delay)}
+      .sb-label{animation:sbText 14s linear infinite}
+      .sb-rail{animation:sbRail 14s linear infinite}
+      .beam-frame *{animation-delay:var(--delay)}
+      @keyframes sbLift0{0%{transform:translateY(0px);color:#2d3142}1.71429%{transform:translateY(-7px);color:#ef632b}3.71429%{transform:translateY(-5px);color:#ef632b}7.85714%{transform:translateY(0px);color:#2d3142}14.28571%{transform:translateY(0px);color:#2d3142}57.14286%{transform:translateY(0px);color:#2d3142}58.85714%{transform:translateY(-7px);color:#ef632b}60.85714%{transform:translateY(-5px);color:#ef632b}65%{transform:translateY(0px);color:#2d3142}71.42857%{transform:translateY(0px);color:#2d3142}85.71429%{transform:translateY(0px);color:#2d3142}94.42857%{transform:translateY(0px);color:#2d3142}96.57143%{transform:translateY(-7px);color:#ef632b}98.28571%{transform:translateY(-5px);color:#ef632b}100%{transform:translateY(0px);color:#2d3142}}.sb-unit0{animation:sbLift0 14s cubic-bezier(.33,0,.15,1) infinite}
+@keyframes sbLift1{0%{transform:translateY(0px);color:#2d3142}8.71429%{transform:translateY(0px);color:#2d3142}10.85714%{transform:translateY(-7px);color:#ef632b}12.57143%{transform:translateY(-5px);color:#ef632b}14.28571%{transform:translateY(0px);color:#2d3142}14.28571%{transform:translateY(0px);color:#2d3142}16%{transform:translateY(-7px);color:#ef632b}18%{transform:translateY(-5px);color:#ef632b}22.14286%{transform:translateY(0px);color:#2d3142}28.57143%{transform:translateY(0px);color:#2d3142}28.57143%{transform:translateY(0px);color:#2d3142}37.28571%{transform:translateY(0px);color:#2d3142}39.42857%{transform:translateY(-7px);color:#ef632b}41.14286%{transform:translateY(-5px);color:#ef632b}42.85714%{transform:translateY(0px);color:#2d3142}42.85714%{transform:translateY(0px);color:#2d3142}44.57143%{transform:translateY(-7px);color:#ef632b}46.57143%{transform:translateY(-5px);color:#ef632b}50.71429%{transform:translateY(0px);color:#2d3142}57.14286%{transform:translateY(0px);color:#2d3142}}.sb-unit1{animation:sbLift1 14s cubic-bezier(.33,0,.15,1) infinite}
+@keyframes sbLift2{14.28571%{transform:translateY(0px);color:#2d3142}23%{transform:translateY(0px);color:#2d3142}25.14286%{transform:translateY(-7px);color:#ef632b}26.85714%{transform:translateY(-5px);color:#ef632b}28.57143%{transform:translateY(0px);color:#2d3142}28.57143%{transform:translateY(0px);color:#2d3142}30.28571%{transform:translateY(-7px);color:#ef632b}32.28571%{transform:translateY(-5px);color:#ef632b}36.42857%{transform:translateY(0px);color:#2d3142}42.85714%{transform:translateY(0px);color:#2d3142}}.sb-unit2{animation:sbLift2 14s cubic-bezier(.33,0,.15,1) infinite}
+@keyframes sbLift3{42.85714%{transform:translateY(0px);color:#2d3142}51.57143%{transform:translateY(0px);color:#2d3142}53.71429%{transform:translateY(-7px);color:#ef632b}55.42857%{transform:translateY(-5px);color:#ef632b}57.14286%{transform:translateY(0px);color:#2d3142}57.14286%{transform:translateY(0px);color:#2d3142}65.85714%{transform:translateY(0px);color:#2d3142}68%{transform:translateY(-7px);color:#ef632b}69.71429%{transform:translateY(-5px);color:#ef632b}71.42857%{transform:translateY(0px);color:#2d3142}71.42857%{transform:translateY(0px);color:#2d3142}73.14286%{transform:translateY(-7px);color:#ef632b}75.14286%{transform:translateY(-5px);color:#ef632b}79.28571%{transform:translateY(0px);color:#2d3142}85.71429%{transform:translateY(0px);color:#2d3142}}.sb-unit3{animation:sbLift3 14s cubic-bezier(.33,0,.15,1) infinite}
+@keyframes sbLift4{71.42857%{transform:translateY(0px);color:#2d3142}80.14286%{transform:translateY(0px);color:#2d3142}82.28571%{transform:translateY(-7px);color:#ef632b}84%{transform:translateY(-5px);color:#ef632b}85.71429%{transform:translateY(0px);color:#2d3142}85.71429%{transform:translateY(0px);color:#2d3142}87.42857%{transform:translateY(-7px);color:#ef632b}89.42857%{transform:translateY(-5px);color:#ef632b}93.57143%{transform:translateY(0px);color:#2d3142}100%{transform:translateY(0px);color:#2d3142}}.sb-unit4{animation:sbLift4 14s cubic-bezier(.33,0,.15,1) infinite}
+      @media(prefers-reduced-motion:reduce){
+        .beam-frame *,.sb-figure,.rotor,.sb-pulse{animation:none!important}
+        .sb-pulse,.sb-cube{display:none}
+        .beam-frame{animation:none!important}.beam-frame.first{opacity:1}
+      }</style>
+    <rect width="900" height="420" fill="#fff"/>
+    <rect width="900" height="292" fill="#f5f5f5"/>
+    <rect width="900" height="292" fill="url(#sb-grid)"/>
+    <path d="M0 292H900" stroke="#dae0e6"/>
+    <rect y="414" width="900" height="6" fill="#e4e9ee"/>
+    <path d="M156 157H210" stroke="#c4cdd7" stroke-width="2" stroke-dasharray="3 6" stroke-linecap="round"/><path d="M334 157H388" stroke="#c4cdd7" stroke-width="2" stroke-dasharray="3 6" stroke-linecap="round"/><path d="M690 157H744" stroke="#c4cdd7" stroke-width="2" stroke-dasharray="3 6" stroke-linecap="round"/>
+    <g transform="translate(272 201) scale(1)"><ellipse class="sb-pulse" style="--delay:0s" rx="61" ry="19" fill="none" stroke="#ef632b" stroke-width="2.5" opacity="0"/></g><g transform="translate(450 201) scale(1)"><ellipse class="sb-pulse" style="--delay:2s" rx="61" ry="19" fill="none" stroke="#ef632b" stroke-width="2.5" opacity="0"/></g><g transform="translate(272 201) scale(1)"><ellipse class="sb-pulse" style="--delay:4s" rx="61" ry="19" fill="none" stroke="#ef632b" stroke-width="2.5" opacity="0"/></g><g transform="translate(628 201) scale(1)"><ellipse class="sb-pulse" style="--delay:6s" rx="61" ry="19" fill="none" stroke="#ef632b" stroke-width="2.5" opacity="0"/></g><g transform="translate(628 201) scale(1)"><ellipse class="sb-pulse" style="--delay:8s" rx="61" ry="19" fill="none" stroke="#ef632b" stroke-width="2.5" opacity="0"/></g><g transform="translate(806 201) scale(1)"><ellipse class="sb-pulse" style="--delay:10s" rx="61" ry="19" fill="none" stroke="#ef632b" stroke-width="2.5" opacity="0"/></g><g transform="translate(94 201) scale(1)"><ellipse class="sb-pulse" style="--delay:12s" rx="61" ry="19" fill="none" stroke="#ef632b" stroke-width="2.5" opacity="0"/></g>
+    <g transform="translate(94 0)">
+        <g transform="translate(0 155) scale(1)">
+          <ellipse cy="46" cx="4" rx="70" ry="22" fill="url(#sb-shadow)"/>
+          <g class="sb-figure sb-unit0" color="#2d3142"><g transform="translate(0 25)" stroke="#738399" stroke-width="1.3" stroke-linejoin="round">
+      <path fill="url(#sb-front)" d="M-55 0 0 27.5v7l-55 -27.5Z"/>
+      <path fill="url(#sb-side)" d="M55 0 0 27.5v7l55 -27.5Z"/>
+      <path fill="url(#sb-lid)" d="M-55 0 0 -27.5 55 0 0 27.5Z"/>
+      <path fill="none" stroke="#fff" opacity=".74" d="M-53 2 0 28.5 53 2"/>
+    </g><g stroke="#273346" stroke-width="1.6">
+      <path d="M-33 19Q-33-12 0-12T33 19V24Q0 49-33 24Z" fill="url(#sb-jacket)"/>
+      <path d="M-15-7 0 12 15-7Q0-15-15-7" fill="#fff"/>
+      <path d="M0 8v24" stroke="currentColor" stroke-width="4"/>
+      <circle cy="-32" r="23" fill="url(#sb-orb)"/>
+      </g></g>
+        </g><text x="0" y="254" font-size="23" font-weight="600">User</text>
+      </g><g transform="translate(272 0)">
+        <g transform="translate(0 155) scale(1)">
+          <ellipse cy="46" cx="4" rx="70" ry="22" fill="url(#sb-shadow)"/>
+          <g class="sb-figure sb-unit1" color="#2d3142"><g transform="translate(0 25)" stroke="#738399" stroke-width="1.3" stroke-linejoin="round">
+      <path fill="url(#sb-front)" d="M-55 0 0 27.5v7l-55 -27.5Z"/>
+      <path fill="url(#sb-side)" d="M55 0 0 27.5v7l55 -27.5Z"/>
+      <path fill="url(#sb-lid)" d="M-55 0 0 -27.5 55 0 0 27.5Z"/>
+      <path fill="none" stroke="#fff" opacity=".74" d="M-53 2 0 28.5 53 2"/>
+    </g><path d="M0-19V-3L-32 11M0-3 32 11" stroke="currentColor" stroke-width="6" stroke-linejoin="round" fill="none"/><g transform="translate(-32 8)"><g transform="translate(0 -3)" stroke="#738399" stroke-width="1.3" stroke-linejoin="round">
+      <path fill="url(#sb-front)" d="M-18 0 0 9v13l-18 -9Z"/>
+      <path fill="url(#sb-side)" d="M18 0 0 9v13l18 -9Z"/>
+      <path fill="url(#sb-lid)" d="M-18 0 0 -9 18 0 0 9Z"/>
+      <path fill="none" stroke="#fff" opacity=".74" d="M-16 2 0 10 16 2"/>
+    </g></g><g transform="translate(32 8)"><g transform="translate(0 -3)" stroke="#738399" stroke-width="1.3" stroke-linejoin="round">
+      <path fill="url(#sb-front)" d="M-18 0 0 9v13l-18 -9Z"/>
+      <path fill="url(#sb-side)" d="M18 0 0 9v13l18 -9Z"/>
+      <path fill="url(#sb-lid)" d="M-18 0 0 -9 18 0 0 9Z"/>
+      <path fill="none" stroke="#fff" opacity=".74" d="M-16 2 0 10 16 2"/>
+    </g></g><g transform="translate(0 -41)" stroke="#273346" stroke-width="1.3" stroke-linejoin="round">
+      <path fill="currentColor" d="M-28 0 0 14v20l-28 -14Z"/>
+      <path fill="#273346" d="M28 0 0 14v20l28 -14Z"/>
+      <path fill="url(#sb-lid)" d="M-28 0 0 -14 28 0 0 14Z"/>
+      <path fill="none" stroke="#fff" opacity=".74" d="M-26 2 0 15 26 2"/>
+    </g><g transform="matrix(1 .5 -1 .5 0 -41)"><rect x="-7" y="-3" width="14" height="6" rx="3" fill="currentColor"/></g></g>
+        </g><text x="0" y="254" font-size="23" font-weight="600">Seqbeam</text>
+      </g><g transform="translate(450 0)">
+        <g transform="translate(0 155) scale(1)">
+          <ellipse cy="46" cx="4" rx="70" ry="22" fill="url(#sb-shadow)"/>
+          <g class="sb-figure sb-unit2" color="#2d3142"><g transform="translate(0 25)" stroke="#738399" stroke-width="1.3" stroke-linejoin="round">
+      <path fill="url(#sb-front)" d="M-55 0 0 27.5v7l-55 -27.5Z"/>
+      <path fill="url(#sb-side)" d="M55 0 0 27.5v7l55 -27.5Z"/>
+      <path fill="url(#sb-lid)" d="M-55 0 0 -27.5 55 0 0 27.5Z"/>
+      <path fill="none" stroke="#fff" opacity=".74" d="M-53 2 0 28.5 53 2"/>
+    </g><ellipse cy="23" rx="31" ry="12" fill="#8fa4bd"/>
+      <g transform="translate(0 -15) rotate(-18)">
+        <circle r="43" fill="url(#sb-orb)" stroke="#506178" stroke-width="2"/>
+        <g stroke="#5c708a" stroke-width="1.8" fill="none">
+          <ellipse rx="25" ry="43"/><path d="M0-43V43M-43 0H43M-36-23Q0-14 36-23M-36 23Q0 14 36 23"/>
+        </g>
+        <ellipse rx="53" ry="14" fill="none" transform="rotate(-12)" stroke="currentColor" stroke-width="3"/>
+        <circle cx="46" cy="-17" r="5" fill="currentColor" stroke="#fff" stroke-width="1.5"/>
+      </g></g>
+        </g><text x="0" y="254" font-size="23" font-weight="600">GitHub</text>
+      </g><g transform="translate(628 0)">
+        <g transform="translate(0 155) scale(1)">
+          <ellipse cy="46" cx="4" rx="70" ry="22" fill="url(#sb-shadow)"/>
+          <g class="sb-figure sb-unit3" color="#2d3142"><g stroke-linejoin="round" stroke="#273346" stroke-width="1.6">
+    <path d="M-49 16 -42 -52 -35 -55 48 -20 42 48 35 51Z" fill="#9daec2"/>
+    <path d="M-49 16 -42 -52 41 -17 35 51Z" fill="#1e2c40"/>
+    <g transform="matrix(1 .42 -.1 1 -37 -44)" stroke="none">
+      <rect width="73" height="55" rx="2" fill="#344860"/>
+      <path fill="#52657b" d="M0 0H73V10H0Z"/>
+      <g fill="#e7eef5"><circle cx="5" cy="5" r="1.25"/><circle cx="10" cy="5" r="1.25"/><circle cx="15" cy="5" r="1.25"/></g>
+      <path d="M20 22 11 30 20 38M51 22 60 30 51 38M40 18 31 42" fill="none" stroke="#ffd1a4" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+    <path d="M-49 16 35 51 55 38 55 43 35 57 -49 21Z" fill="#8c9bb0"/>
+    <path d="M-49 16 35 51 55 38 41 32 35 46 -43 13Z" fill="#cad4df"/>
+  </g></g>
+        </g><text x="0" y="254" font-size="23" font-weight="600">Editor</text>
+      </g><g transform="translate(806 0)">
+        <g transform="translate(0 155) scale(1)">
+          <ellipse cy="46" cx="4" rx="70" ry="22" fill="url(#sb-shadow)"/>
+          <g class="sb-figure sb-unit4" color="#2d3142"><g transform="translate(0 25)" stroke="#738399" stroke-width="1.3" stroke-linejoin="round">
+      <path fill="url(#sb-front)" d="M-55 0 0 27.5v7l-55 -27.5Z"/>
+      <path fill="url(#sb-side)" d="M55 0 0 27.5v7l55 -27.5Z"/>
+      <path fill="url(#sb-lid)" d="M-55 0 0 -27.5 55 0 0 27.5Z"/>
+      <path fill="none" stroke="#fff" opacity=".74" d="M-53 2 0 28.5 53 2"/>
+    </g><g transform="translate(0 9)" stroke="#273346" stroke-width="1.3" stroke-linejoin="round">
+      <path fill="#273346" d="M-43 0 0 21.5v12l-43 -21.5Z"/>
+      <path fill="#4b5e73" d="M43 0 0 21.5v12l43 -21.5Z"/>
+      <path fill="#334357" d="M-43 0 0 -21.5 43 0 0 21.5Z"/>
+      <path fill="none" stroke="#fff" opacity=".74" d="M-41 2 0 22.5 41 2"/>
+    </g><g transform="matrix(1 .5 -1 .5 0 8)"><path d="M-19 -13h38M-13 -19v38" fill="none" stroke="#bcc8d7" stroke-width="2.5"/><path d="M-19 -8h38M-8 -19v38" fill="none" stroke="#bcc8d7" stroke-width="2.5"/><path d="M-19 -3h38M-3 -19v38" fill="none" stroke="#bcc8d7" stroke-width="2.5"/><path d="M-19 2h38M2 -19v38" fill="none" stroke="#bcc8d7" stroke-width="2.5"/><path d="M-19 7h38M7 -19v38" fill="none" stroke="#bcc8d7" stroke-width="2.5"/><path d="M-19 12h38M12 -19v38" fill="none" stroke="#bcc8d7" stroke-width="2.5"/></g><g transform="translate(0 -6)" stroke="#273346" stroke-width="1.3" stroke-linejoin="round">
+      <path fill="#273346" d="M-29 0 0 14.5v11l-29 -14.5Z"/>
+      <path fill="#435368" d="M29 0 0 14.5v11l29 -14.5Z"/>
+      <path fill="#728399" d="M-29 0 0 -14.5 29 0 0 14.5Z"/>
+      <path fill="none" stroke="#fff" opacity=".74" d="M-27 2 0 15.5 27 2"/>
+    </g><g transform="translate(0 -14)" stroke="#273346" stroke-width="1.3" stroke-linejoin="round">
+      <path fill="#273346" d="M-21 0 0 10.5v7l-21 -10.5Z"/>
+      <path fill="#273346" d="M21 0 0 10.5v7l21 -10.5Z"/>
+      <path fill="currentColor" d="M-21 0 0 -10.5 21 0 0 10.5Z"/>
+      <path fill="none" stroke="#fff" opacity=".74" d="M-19 2 0 11.5 19 2"/>
+    </g><g transform="matrix(1 .5 -1 .5 0 -14)"><path d="M-6 0H6M0-6V6" stroke="#fff" stroke-width="3"/></g></g>
+        </g><text x="0" y="254" font-size="23" font-weight="600">Renderer</text>
+      </g>
+    <g class="beam-frame first" opacity="1" style="--delay:0s">
+        <g class="sb-rail">
+          <path d="M156 157H206" fill="none" stroke="#bf4520" stroke-width="3"  marker-end="url(#sb-tip)"/>
+          <path class="sb-ink" d="M156 157H206" fill="none" stroke="#ef632b" stroke-width="3.5" pathLength="1000" stroke-dasharray="1000 1000" />
+        <g class="sb-cube" style="offset-path:path('M156 157H206')" opacity="0">
+          <path d="M0-12 11-6V6L0 12-11 6V-6Z" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M0-12 11-6 0 0-11-6Z" fill="#ffac63"/>
+          <path d="M-11-6 0 0V12L-11 6Z" fill="#f66022"/>
+          <path d="M11-6 0 0V12L11 6Z" fill="#bd3b10"/>
+        </g>
+        </g>
+        <g text-anchor="start">
+      <text x="37" y="368" font-size="43" font-weight="700">01</text><text x="106" y="365" font-size="20" fill="#596d84" font-weight="500">/ 07</text>
+      <path d="M168 319v67" stroke="#d5dce4" stroke-width="1.5"/>
+      <g class="sb-label">
+        <text x="195" y="328" font-size="19" fill="#bf4520" font-weight="600">User  →  Seqbeam</text>
+        <text x="195" y="375" font-size="31" font-weight="650">Paste a GitHub URL</text>
+      </g>
+    </g>
+        <rect y="414" width="128.57143" height="6" fill="#bf4520"/>
+      </g><g class="beam-frame" opacity="0" style="--delay:2s">
+        <g class="sb-rail">
+          <path d="M334 157H384" fill="none" stroke="#bf4520" stroke-width="3"  marker-end="url(#sb-tip)"/>
+          <path class="sb-ink" d="M334 157H384" fill="none" stroke="#ef632b" stroke-width="3.5" pathLength="1000" stroke-dasharray="1000 1000" />
+        <g class="sb-cube" style="offset-path:path('M334 157H384')" opacity="0">
+          <path d="M0-12 11-6V6L0 12-11 6V-6Z" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M0-12 11-6 0 0-11-6Z" fill="#ffac63"/>
+          <path d="M-11-6 0 0V12L-11 6Z" fill="#f66022"/>
+          <path d="M11-6 0 0V12L11 6Z" fill="#bd3b10"/>
+        </g>
+        </g>
+        <g text-anchor="start">
+      <text x="37" y="368" font-size="43" font-weight="700">02</text><text x="106" y="365" font-size="20" fill="#596d84" font-weight="500">/ 07</text>
+      <path d="M168 319v67" stroke="#d5dce4" stroke-width="1.5"/>
+      <g class="sb-label">
+        <text x="195" y="328" font-size="19" fill="#bf4520" font-weight="600">Seqbeam  →  GitHub</text>
+        <text x="195" y="357" font-size="24" font-weight="650">Read the project tree</text><text x="195" y="386" font-size="24" font-weight="650">and selected files</text>
+      </g>
+    </g>
+        <rect y="414" width="257.14286" height="6" fill="#bf4520"/>
+      </g><g class="beam-frame" opacity="0" style="--delay:4s">
+        <g class="sb-rail">
+          <path d="M388 157H338" fill="none" stroke="#bf4520" stroke-width="3" stroke-dasharray="6 6" marker-end="url(#sb-tip)"/>
+          <path class="sb-ink" d="M388 157H338" fill="none" stroke="#ef632b" stroke-width="3.5" pathLength="1000" stroke-dasharray="1000 1000" stroke-opacity=".24"/>
+        <g class="sb-cube" style="offset-path:path('M388 157H338')" opacity="0">
+          <path d="M0-12 11-6V6L0 12-11 6V-6Z" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M0-12 11-6 0 0-11-6Z" fill="#ffac63"/>
+          <path d="M-11-6 0 0V12L-11 6Z" fill="#f66022"/>
+          <path d="M11-6 0 0V12L11 6Z" fill="#bd3b10"/>
+        </g>
+        </g>
+        <g text-anchor="start">
+      <text x="37" y="368" font-size="43" font-weight="700">03</text><text x="106" y="365" font-size="20" fill="#596d84" font-weight="500">/ 07</text>
+      <path d="M168 319v67" stroke="#d5dce4" stroke-width="1.5"/>
+      <g class="sb-label">
+        <text x="195" y="328" font-size="19" fill="#bf4520" font-weight="600">GitHub  →  Seqbeam</text>
+        <text x="195" y="375" font-size="31" font-weight="650">Return documentation and source</text>
+      </g>
+    </g>
+        <rect y="414" width="385.71429" height="6" fill="#bf4520"/>
+      </g><g class="beam-frame" opacity="0" style="--delay:6s">
+        <g class="sb-rail">
+          <path d="M272 89C272 16 628 16 628 89" fill="none" stroke="#bf4520" stroke-width="3"  marker-end="url(#sb-tip)"/>
+          <path class="sb-ink" d="M272 89C272 16 628 16 628 89" fill="none" stroke="#ef632b" stroke-width="3.5" pathLength="1000" stroke-dasharray="1000 1000" />
+        <g class="sb-cube" style="offset-path:path('M272 89C272 16 628 16 628 89')" opacity="0">
+          <path d="M0-12 11-6V6L0 12-11 6V-6Z" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M0-12 11-6 0 0-11-6Z" fill="#ffac63"/>
+          <path d="M-11-6 0 0V12L-11 6Z" fill="#f66022"/>
+          <path d="M11-6 0 0V12L11 6Z" fill="#bd3b10"/>
+        </g>
+        </g>
+        <g text-anchor="start">
+      <text x="37" y="368" font-size="43" font-weight="700">04</text><text x="106" y="365" font-size="20" fill="#596d84" font-weight="500">/ 07</text>
+      <path d="M168 319v67" stroke="#d5dce4" stroke-width="1.5"/>
+      <g class="sb-label">
+        <text x="195" y="328" font-size="19" fill="#bf4520" font-weight="600">Seqbeam  →  Editor</text>
+        <text x="195" y="375" font-size="31" font-weight="650">Build an editable Mermaid draft</text>
+      </g>
+    </g>
+        <rect y="414" width="514.28571" height="6" fill="#bf4520"/>
+      </g><g class="beam-frame" opacity="0" style="--delay:8s">
+        <g class="sb-rail">
+          <path d="M94 89C94 16 628 16 628 89" fill="none" stroke="#bf4520" stroke-width="3"  marker-end="url(#sb-tip)"/>
+          <path class="sb-ink" d="M94 89C94 16 628 16 628 89" fill="none" stroke="#ef632b" stroke-width="3.5" pathLength="1000" stroke-dasharray="1000 1000" />
+        <g class="sb-cube" style="offset-path:path('M94 89C94 16 628 16 628 89')" opacity="0">
+          <path d="M0-12 11-6V6L0 12-11 6V-6Z" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M0-12 11-6 0 0-11-6Z" fill="#ffac63"/>
+          <path d="M-11-6 0 0V12L-11 6Z" fill="#f66022"/>
+          <path d="M11-6 0 0V12L11 6Z" fill="#bd3b10"/>
+        </g>
+        </g>
+        <g text-anchor="start">
+      <text x="37" y="368" font-size="43" font-weight="700">05</text><text x="106" y="365" font-size="20" fill="#596d84" font-weight="500">/ 07</text>
+      <path d="M168 319v67" stroke="#d5dce4" stroke-width="1.5"/>
+      <g class="sb-label">
+        <text x="195" y="328" font-size="19" fill="#bf4520" font-weight="600">User  →  Editor</text>
+        <text x="195" y="375" font-size="31" font-weight="650">Review steps and file references</text>
+      </g>
+    </g>
+        <rect y="414" width="642.85714" height="6" fill="#bf4520"/>
+      </g><g class="beam-frame" opacity="0" style="--delay:10s">
+        <g class="sb-rail">
+          <path d="M690 157H740" fill="none" stroke="#bf4520" stroke-width="3"  marker-end="url(#sb-tip)"/>
+          <path class="sb-ink" d="M690 157H740" fill="none" stroke="#ef632b" stroke-width="3.5" pathLength="1000" stroke-dasharray="1000 1000" />
+        <g class="sb-cube" style="offset-path:path('M690 157H740')" opacity="0">
+          <path d="M0-12 11-6V6L0 12-11 6V-6Z" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M0-12 11-6 0 0-11-6Z" fill="#ffac63"/>
+          <path d="M-11-6 0 0V12L-11 6Z" fill="#f66022"/>
+          <path d="M11-6 0 0V12L11 6Z" fill="#bd3b10"/>
+        </g>
+        </g>
+        <g text-anchor="start">
+      <text x="37" y="368" font-size="43" font-weight="700">06</text><text x="106" y="365" font-size="20" fill="#596d84" font-weight="500">/ 07</text>
+      <path d="M168 319v67" stroke="#d5dce4" stroke-width="1.5"/>
+      <g class="sb-label">
+        <text x="195" y="328" font-size="19" fill="#bf4520" font-weight="600">Editor  →  Renderer</text>
+        <text x="195" y="375" font-size="31" font-weight="650">Render the sequence</text>
+      </g>
+    </g>
+        <rect y="414" width="771.42857" height="6" fill="#bf4520"/>
+      </g><g class="beam-frame" opacity="0" style="--delay:12s">
+        <g class="sb-rail">
+          <path d="M806 89C806 16 94 16 94 89" fill="none" stroke="#bf4520" stroke-width="3" stroke-dasharray="6 6" marker-end="url(#sb-tip)"/>
+          <path class="sb-ink" d="M806 89C806 16 94 16 94 89" fill="none" stroke="#ef632b" stroke-width="3.5" pathLength="1000" stroke-dasharray="1000 1000" stroke-opacity=".24"/>
+        <g class="sb-cube" style="offset-path:path('M806 89C806 16 94 16 94 89')" opacity="0">
+          <path d="M0-12 11-6V6L0 12-11 6V-6Z" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M0-12 11-6 0 0-11-6Z" fill="#ffac63"/>
+          <path d="M-11-6 0 0V12L-11 6Z" fill="#f66022"/>
+          <path d="M11-6 0 0V12L11 6Z" fill="#bd3b10"/>
+        </g>
+        </g>
+        <g text-anchor="start">
+      <text x="37" y="368" font-size="43" font-weight="700">07</text><text x="106" y="365" font-size="20" fill="#596d84" font-weight="500">/ 07</text>
+      <path d="M168 319v67" stroke="#d5dce4" stroke-width="1.5"/>
+      <g class="sb-label">
+        <text x="195" y="328" font-size="19" fill="#bf4520" font-weight="600">Renderer  →  User</text>
+        <text x="195" y="375" font-size="31" font-weight="650">Download the animated SVG</text>
+      </g>
+    </g>
+        <rect y="414" width="900" height="6" fill="#bf4520"/>
+      </g>
+    <path d="M128.57143 414v6M257.14286 414v6M385.71429 414v6M514.28571 414v6M642.85714 414v6M771.42857 414v6" stroke="white" stroke-width="1.5"/>
+  </svg>

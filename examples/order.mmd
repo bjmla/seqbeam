@@ -1,0 +1,12 @@
+sequenceDiagram
+    actor 买家
+    participant Shop as 商店
+    participant Stock as 库存
+    participant Pay as 支付
+    买家->>Shop: 提交订单
+    Shop->>Stock: 锁定库存
+    Stock-->>Shop: 已锁定
+    Shop->>Pay: 请求支付
+    Pay-->>Shop: 支付成功
+    Shop->>Shop: 更新订单状态
+    Shop-->>买家: 下单成功

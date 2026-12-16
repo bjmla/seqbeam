@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="beam-title beam-desc" text-anchor="middle" fill="#2d3142" font-family="system-ui, sans-serif">
+    <title id="beam-title">Fetch product</title>
+    <desc id="beam-desc">API → Database: Fetch product</desc>
+    <defs>
+      <linearGradient id="sb-lid" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e6edf5"/></linearGradient><linearGradient id="sb-front" x2="0.35" y2="1"><stop offset="0" stop-color="#eef3f9"/><stop offset="1" stop-color="#c7d3e2"/></linearGradient><linearGradient id="sb-side" x2="0.35" y2="1"><stop offset="0" stop-color="#b0bfd1"/><stop offset="1" stop-color="#8294ad"/></linearGradient><linearGradient id="sb-steel" x2="1" y2="0"><stop offset="0" stop-color="#b1c0d3"/><stop offset="0.25" stop-color="#f8fbfe"/><stop offset="0.5" stop-color="#e1e9f1"/><stop offset="0.75" stop-color="#9aacc1"/><stop offset="1" stop-color="#7488a1"/></linearGradient><linearGradient id="sb-motor" x2="0.35" y2="1"><stop offset="0" stop-color="#8ea0b7"/><stop offset="0.5" stop-color="#eff5fb"/><stop offset="1" stop-color="#8297ae"/></linearGradient><linearGradient id="sb-jacket" x2="0.35" y2="1"><stop offset="0" stop-color="#536780"/><stop offset="1" stop-color="#26374e"/></linearGradient><radialGradient id="sb-orb" cx=".3" cy=".2" r=".85"><stop stop-color="#fff"/><stop offset=".6" stop-color="#e0e9f2"/><stop offset="1" stop-color="#99abc1"/></radialGradient><radialGradient id="sb-shadow"><stop stop-color="#1c314f" stop-opacity=".26"/><stop offset="1" stop-color="#1c314f" stop-opacity="0"/></radialGradient>
+      <marker id="sb-tip" viewBox="0 0 14 14" refX="12" refY="7" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1 13 7 1 13 4 7Z" fill="#bf4520"/></marker>
+      <pattern id="sb-grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#d7dee5"/></pattern>
+    </defs>
+
+    <rect width="900" height="420" fill="#fff"/>
+    <rect width="900" height="292" fill="#f5f5f5"/>
+    <rect width="900" height="292" fill="url(#sb-grid)"/>
+    <path d="M0 292H900" stroke="#dae0e6"/>
+    <rect y="414" width="900" height="6" fill="#e4e9ee"/>
+
+
+    <g transform="translate(117 0)">
+        <g transform="translate(0 155) scale(1)">
+          <ellipse cy="46" cx="4" rx="70" ry="22" fill="url(#sb-shadow)"/>
+          <g class="sb-figure sb-unit0" color="#2d3142"><g stroke-linejoin="round" stroke="#273346" stroke-width="1.6">
+    <path d="M-49 16 -42 -52 -35 -55 48 -20 42 48 35 51Z" fill="#9daec2"/>
+    <path d="M-49 16 -42 -52 41 -17 35 51Z" fill="#1e2c40"/>
+    <g transform="matrix(1 .42 -.1 1 -37 -44)" stroke="none">
+      <rect width="73" height="55" rx="2" fill="#344860"/>
+      <path fill="#52657b" d="M0 0H73V10H0Z"/>
+      <g fill="#e7eef5"><circle cx="5" cy="5" r="1.25"/><circle cx="10" cy="5" r="1.25"/><circle cx="15" cy="5" r="1.25"/></g>
+      <path d="M10 21l6 5-6 5m10 0h9" fill="none" stroke="#ffe6c6" stroke-width="3" stroke-linecap="round"/><rect x="9" y="39" width="38" height="3" rx="1.5" fill="#abc2d8"/><rect x="51" y="39" width="8" height="3" rx="1.5" fill="#ff8852"/>
+    </g>
+    <path d="M-49 16 35 51 55 38 55 43 35 57 -49 21Z" fill="#8c9bb0"/>
+    <path d="M-49 16 35 51 55 38 41 32 35 46 -43 13Z" fill="#cad4df"/>
+  </g></g>
+        </g><text x="0" y="254" font-size="23" font-weight="600">Client</text>
+      </g><g transform="translate(339 0)">
+        <g transform="translate(0 155) scale(1)">
+          <ellipse cy="46" cx="4" rx="70" ry="22" fill="url(#sb-shadow)"/>
+          <g class="sb-figure sb-unit1" color="#2d3142"><g transform="translate(0 9)" stroke="#738399" stroke-width="1.3" stroke-linejoin="round">
+      <path fill="url(#sb-front)" d="M-51 0 0 25.5v17l-51 -25.5Z"/>
+      <path fill="url(#sb-side)" d="M51 0 0 25.5v17l51 -25.5Z"/>
+      <path fill="url(#sb-lid)" d="M-51 0 0 -25.5 51 0 0 25.5Z"/>
+      <path fill="none" stroke="#fff" opacity=".74" d="M-49 2 0 26.5 49 2"/>
+    </g><g transform="matrix(1 .5 0 1 -51 9)">
+    <rect x="5" y="5" width="41" height="9" rx="4.5" fill="#273346"/><rect x="9" y="8" width="14" height="3" rx="1.5" fill="#94a6bd"/><rect x="34" y="7" width="4" height="4" rx="2" fill="currentColor"/><rect x="40" y="7" width="3" height="4" rx="2" fill="#f8fafc"/></g>
+    <g transform="matrix(1 -.5 0 1 0 34.5)"><rect x="6" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="10" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="14" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="18" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="22" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="26" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="30" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="34" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="38" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="42" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/></g><g transform="translate(0 -15)" stroke="#738399" stroke-width="1.3" stroke-linejoin="round">
+      <path fill="url(#sb-front)" d="M-51 0 0 25.5v17l-51 -25.5Z"/>
+      <path fill="url(#sb-side)" d="M51 0 0 25.5v17l51 -25.5Z"/>
+      <path fill="url(#sb-lid)" d="M-51 0 0 -25.5 51 0 0 25.5Z"/>
+      <path fill="none" stroke="#fff" opacity=".74" d="M-49 2 0 26.5 49 2"/>
+    </g><g transform="matrix(1 .5 0 1 -51 -15)">
+    <rect x="5" y="5" width="41" height="9" rx="4.5" fill="#273346"/><rect x="9" y="8" width="14" height="3" rx="1.5" fill="#94a6bd"/><rect x="34" y="7" width="4" height="4" rx="2" fill="currentColor"/><rect x="40" y="7" width="3" height="4" rx="2" fill="#f8fafc"/></g>
+    <g transform="matrix(1 -.5 0 1 0 10.5)"><rect x="6" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="10" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="14" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="18" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="22" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="26" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="30" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="34" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="38" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="42" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/></g><g transform="translate(0 -39)" stroke="#738399" stroke-width="1.3" stroke-linejoin="round">
+      <path fill="url(#sb-front)" d="M-51 0 0 25.5v17l-51 -25.5Z"/>
+      <path fill="url(#sb-side)" d="M51 0 0 25.5v17l51 -25.5Z"/>
+      <path fill="url(#sb-lid)" d="M-51 0 0 -25.5 51 0 0 25.5Z"/>
+      <path fill="none" stroke="#fff" opacity=".74" d="M-49 2 0 26.5 49 2"/>
+    </g><g transform="matrix(1 .5 0 1 -51 -39)">
+    <rect x="5" y="5" width="41" height="9" rx="4.5" fill="#273346"/><rect x="9" y="8" width="14" height="3" rx="1.5" fill="#94a6bd"/><rect x="34" y="7" width="4" height="4" rx="2" fill="currentColor"/><rect x="40" y="7" width="3" height="4" rx="2" fill="#f8fafc"/></g>
+    <g transform="matrix(1 -.5 0 1 0 -13.5)"><rect x="6" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="10" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="14" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="18" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="22" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="26" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="30" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="34" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="38" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="42" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/></g><g transform="matrix(1 .5 -1 .5 0 -39)"><g fill="#a2b1c3"><rect x="-14" y="-12" width="28" height="2" rx="1" fill="#9caab9"/><rect x="-14" y="-7" width="28" height="2" rx="1" fill="#9caab9"/><rect x="-14" y="-2" width="28" height="2" rx="1" fill="#9caab9"/><rect x="-14" y="3" width="28" height="2" rx="1" fill="#9caab9"/></g></g></g>
+        </g><text x="0" y="254" font-size="23" font-weight="600">API</text>
+      </g><g transform="translate(561 0)">
+        <g transform="translate(0 155) scale(1)">
+          <ellipse cy="46" cx="4" rx="70" ry="22" fill="url(#sb-shadow)"/>
+          <g class="sb-figure sb-unit2" color="#2d3142"><g transform="translate(0 14)" stroke="#738399" stroke-width="1.3" stroke-linejoin="round">
+      <path fill="url(#sb-front)" d="M-52 0 0 26v9l-52 -26Z"/>
+      <path fill="url(#sb-side)" d="M52 0 0 26v9l52 -26Z"/>
+      <path fill="url(#sb-lid)" d="M-52 0 0 -26 52 0 0 26Z"/>
+      <path fill="none" stroke="#fff" opacity=".74" d="M-50 2 0 27 50 2"/>
+    </g><g transform="translate(0 -10)" stroke="#273346" stroke-width="1.3" stroke-linejoin="round">
+      <path fill="currentColor" d="M-52 0 0 26v9l-52 -26Z"/>
+      <path fill="#273346" d="M52 0 0 26v9l52 -26Z"/>
+      <path fill="url(#sb-lid)" d="M-52 0 0 -26 52 0 0 26Z"/>
+      <path fill="none" stroke="#fff" opacity=".74" d="M-50 2 0 27 50 2"/>
+    </g><g transform="translate(0 -34)" stroke="#738399" stroke-width="1.3" stroke-linejoin="round">
+      <path fill="url(#sb-front)" d="M-52 0 0 26v9l-52 -26Z"/>
+      <path fill="url(#sb-side)" d="M52 0 0 26v9l52 -26Z"/>
+      <path fill="url(#sb-lid)" d="M-52 0 0 -26 52 0 0 26Z"/>
+      <path fill="none" stroke="#fff" opacity=".74" d="M-50 2 0 27 50 2"/>
+    </g><g transform="matrix(1 .5 -1 .5 0 -34)"><path d="M-1-19 -15 3h11v15L15-5H4l5-14Z" fill="currentColor"/></g></g>
+        </g><text x="0" y="254" font-size="23" font-weight="600">Cache</text>
+      </g><g transform="translate(783 0)">
+        <g transform="translate(0 155) scale(1)">
+          <ellipse cy="46" cx="4" rx="70" ry="22" fill="url(#sb-shadow)"/>
+          <g class="sb-figure sb-unit3" color="#2d3142"><g transform="translate(0 7)" stroke="#738399" stroke-width="1.3">
+    <path d="M-45 0v20a45 19 0 0 0 90 0V0Z" fill="url(#sb-steel)"/>
+    <ellipse rx="45" ry="19" fill="url(#sb-lid)"/>
+    <path d="M-44 2a44 19 0 0 0 88 0" stroke="white" opacity=".8" fill="none"/>
+    <g transform="translate(-30 22) skewY(12)" stroke="none"><rect x="0" y="0" width="11" height="4" rx="2" fill="currentColor"/><rect x="14" y="0" width="4" height="4" rx="2" fill="#273346"/></g>
+  </g><g transform="translate(0 -17)" stroke="#738399" stroke-width="1.3">
+    <path d="M-45 0v20a45 19 0 0 0 90 0V0Z" fill="url(#sb-steel)"/>
+    <ellipse rx="45" ry="19" fill="url(#sb-lid)"/>
+    <path d="M-44 2a44 19 0 0 0 88 0" stroke="white" opacity=".8" fill="none"/>
+    <g transform="translate(-30 22) skewY(12)" stroke="none"><rect x="0" y="0" width="11" height="4" rx="2" fill="currentColor"/><rect x="14" y="0" width="4" height="4" rx="2" fill="#273346"/></g>
+  </g><g transform="translate(0 -41)" stroke="#738399" stroke-width="1.3">
+    <path d="M-45 0v20a45 19 0 0 0 90 0V0Z" fill="url(#sb-steel)"/>
+    <ellipse rx="45" ry="19" fill="url(#sb-lid)"/>
+    <path d="M-44 2a44 19 0 0 0 88 0" stroke="white" opacity=".8" fill="none"/>
+    <g transform="translate(-30 22) skewY(12)" stroke="none"><rect x="0" y="0" width="11" height="4" rx="2" fill="currentColor"/><rect x="14" y="0" width="4" height="4" rx="2" fill="#273346"/></g>
+  </g><ellipse cy="-41" rx="32" ry="12" fill="#d8e2eb" stroke="#bac6d4"/><ellipse cy="-39" rx="30" ry="10" fill="url(#sb-lid)"/></g>
+        </g><text x="0" y="254" font-size="23" font-weight="600">Database</text>
+      </g>
+    <g class="beam-frame" opacity="1" style="--delay:6s">
+        <g class="sb-rail">
+          <path d="M339 89C339 16 783 16 783 89" fill="none" stroke="#bf4520" stroke-width="3"  marker-end="url(#sb-tip)"/>
+
+        </g>
+        <g text-anchor="start">
+      <text x="37" y="368" font-size="43" font-weight="700">04</text><text x="106" y="365" font-size="20" fill="#596d84" font-weight="500">/ 07</text>
+      <path d="M168 319v67" stroke="#d5dce4" stroke-width="1.5"/>
+      <g class="sb-label">
+        <text x="195" y="328" font-size="19" fill="#bf4520" font-weight="600">API  →  Database</text>
+        <text x="195" y="375" font-size="31" font-weight="650">Fetch product</text>
+      </g>
+    </g>
+        <rect y="414" width="514.28571" height="6" fill="#bf4520"/>
+      </g>
+    <path d="M128.57143 414v6M257.14286 414v6M385.71429 414v6M514.28571 414v6M642.85714 414v6M771.42857 414v6" stroke="white" stroke-width="1.5"/>
+  </svg>

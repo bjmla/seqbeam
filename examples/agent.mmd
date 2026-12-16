@@ -1,0 +1,10 @@
+sequenceDiagram
+    actor User
+    User->>Agent: When is the next train?
+    Agent->>Model: Choose a tool
+    Model-->>Agent: timetable("Central")
+    Agent->>Tools: Read timetable
+    Tools-->>Agent: 10:45, platform 3
+    Agent->>Model: Summarize the result
+    Model-->>Agent: Draft reply
+    Agent-->>User: 10:45 on platform 3

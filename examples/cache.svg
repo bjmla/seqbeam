@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="beam-title beam-desc" text-anchor="middle" fill="#2d3142" font-family="system-ui, sans-serif">
+    <title id="beam-title">GET /products/42</title>
+    <desc id="beam-desc">Client → API: GET /products/42
+API → Cache: Look up product
+Cache → API: Cache miss
+API → Database: Fetch product
+Database → API: Product details
+API → Cache: Store for 60s
+API → Client: 200 OK</desc>
+    <defs>
+      <linearGradient id="sb-lid" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e6edf5"/></linearGradient><linearGradient id="sb-front" x2="0.35" y2="1"><stop offset="0" stop-color="#eef3f9"/><stop offset="1" stop-color="#c7d3e2"/></linearGradient><linearGradient id="sb-side" x2="0.35" y2="1"><stop offset="0" stop-color="#b0bfd1"/><stop offset="1" stop-color="#8294ad"/></linearGradient><linearGradient id="sb-steel" x2="1" y2="0"><stop offset="0" stop-color="#b1c0d3"/><stop offset="0.25" stop-color="#f8fbfe"/><stop offset="0.5" stop-color="#e1e9f1"/><stop offset="0.75" stop-color="#9aacc1"/><stop offset="1" stop-color="#7488a1"/></linearGradient><linearGradient id="sb-motor" x2="0.35" y2="1"><stop offset="0" stop-color="#8ea0b7"/><stop offset="0.5" stop-color="#eff5fb"/><stop offset="1" stop-color="#8297ae"/></linearGradient><linearGradient id="sb-jacket" x2="0.35" y2="1"><stop offset="0" stop-color="#536780"/><stop offset="1" stop-color="#26374e"/></linearGradient><radialGradient id="sb-orb" cx=".3" cy=".2" r=".85"><stop stop-color="#fff"/><stop offset=".6" stop-color="#e0e9f2"/><stop offset="1" stop-color="#99abc1"/></radialGradient><radialGradient id="sb-shadow"><stop stop-color="#1c314f" stop-opacity=".26"/><stop offset="1" stop-color="#1c314f" stop-opacity="0"/></radialGradient>
+      <marker id="sb-tip" viewBox="0 0 14 14" refX="12" refY="7" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1 13 7 1 13 4 7Z" fill="#bf4520"/></marker>
+      <pattern id="sb-grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#d7dee5"/></pattern>
+    </defs>
+    <style>
+      @keyframes beamStep { 0% {opacity:1} 14.28571% {opacity:0} 100% {opacity:0} }
+      .beam-frame{opacity:0;animation:beamStep 14s steps(1,end) infinite;animation-delay:var(--delay)}
+      @keyframes beamTravel{0%{offset-distance:0%;opacity:0}1.28571%{offset-distance:0%;opacity:0;animation-timing-function:cubic-bezier(.51,.025,.46,.98)}2.28571%{opacity:1}9.71429%{opacity:1}10.85714%{offset-distance:100%;opacity:0}14.28571%{offset-distance:100%;opacity:0}}
+      @keyframes sbInk{0%{stroke-dashoffset:1000}1.28571%{stroke-dashoffset:1000;animation-timing-function:cubic-bezier(.51,.025,.46,.98)}10.85714%{stroke-dashoffset:0}14.28571%{stroke-dashoffset:0}}
+      @keyframes sbPulse{0%{opacity:0;transform:scale(.55)}8.85714%{opacity:0;transform:scale(.55)}10.42857%{opacity:.88}13.85714%{opacity:0;transform:scale(1.17)}14.28571%{opacity:0}}
+      @keyframes sbText{0%{opacity:1;transform:translateY(4px)}1.35714%{opacity:1;transform:translateY(0)}13.42857%{opacity:1;transform:translateY(0)}14.28571%{opacity:.9;transform:translateY(-2px)}}
+      @keyframes sbRail{0%{opacity:1}12.85714%{opacity:1}14.28571%{opacity:.84}}
+      .sb-cube{offset-rotate:0deg;offset-anchor:0 0;offset-position:0 0;animation:beamTravel 14s linear infinite}
+      .sb-ink{animation:sbInk 14s linear infinite}
+      .sb-pulse{animation:sbPulse 14s linear infinite;animation-delay:var(--delay)}
+      .sb-label{animation:sbText 14s linear infinite}
+      .sb-rail{animation:sbRail 14s linear infinite}
+      .beam-frame *{animation-delay:var(--delay)}
+      @keyframes sbLift0{0%{transform:translateY(0px);color:#2d3142}1.71429%{transform:translateY(-7px);color:#ef632b}3.71429%{transform:translateY(-5px);color:#ef632b}7.85714%{transform:translateY(0px);color:#2d3142}14.28571%{transform:translateY(0px);color:#2d3142}85.71429%{transform:translateY(0px);color:#2d3142}94.42857%{transform:translateY(0px);color:#2d3142}96.57143%{transform:translateY(-7px);color:#ef632b}98.28571%{transform:translateY(-5px);color:#ef632b}100%{transform:translateY(0px);color:#2d3142}}.sb-unit0{animation:sbLift0 14s cubic-bezier(.33,0,.15,1) infinite}
+@keyframes sbLift1{0%{transform:translateY(0px);color:#2d3142}8.71429%{transform:translateY(0px);color:#2d3142}10.85714%{transform:translateY(-7px);color:#ef632b}12.57143%{transform:translateY(-5px);color:#ef632b}14.28571%{transform:translateY(0px);color:#2d3142}14.28571%{transform:translateY(0px);color:#2d3142}16%{transform:translateY(-7px);color:#ef632b}18%{transform:translateY(-5px);color:#ef632b}22.14286%{transform:translateY(0px);color:#2d3142}28.57143%{transform:translateY(0px);color:#2d3142}28.57143%{transform:translateY(0px);color:#2d3142}37.28571%{transform:translateY(0px);color:#2d3142}39.42857%{transform:translateY(-7px);color:#ef632b}41.14286%{transform:translateY(-5px);color:#ef632b}42.85714%{transform:translateY(0px);color:#2d3142}42.85714%{transform:translateY(0px);color:#2d3142}44.57143%{transform:translateY(-7px);color:#ef632b}46.57143%{transform:translateY(-5px);color:#ef632b}50.71429%{transform:translateY(0px);color:#2d3142}57.14286%{transform:translateY(0px);color:#2d3142}57.14286%{transform:translateY(0px);color:#2d3142}65.85714%{transform:translateY(0px);color:#2d3142}68%{transform:translateY(-7px);color:#ef632b}69.71429%{transform:translateY(-5px);color:#ef632b}71.42857%{transform:translateY(0px);color:#2d3142}71.42857%{transform:translateY(0px);color:#2d3142}73.14286%{transform:translateY(-7px);color:#ef632b}75.14286%{transform:translateY(-5px);color:#ef632b}79.28571%{transform:translateY(0px);color:#2d3142}85.71429%{transform:translateY(0px);color:#2d3142}85.71429%{transform:translateY(0px);color:#2d3142}87.42857%{transform:translateY(-7px);color:#ef632b}89.42857%{transform:translateY(-5px);color:#ef632b}93.57143%{transform:translateY(0px);color:#2d3142}100%{transform:translateY(0px);color:#2d3142}}.sb-unit1{animation:sbLift1 14s cubic-bezier(.33,0,.15,1) infinite}
+@keyframes sbLift2{14.28571%{transform:translateY(0px);color:#2d3142}23%{transform:translateY(0px);color:#2d3142}25.14286%{transform:translateY(-7px);color:#ef632b}26.85714%{transform:translateY(-5px);color:#ef632b}28.57143%{transform:translateY(0px);color:#2d3142}28.57143%{transform:translateY(0px);color:#2d3142}30.28571%{transform:translateY(-7px);color:#ef632b}32.28571%{transform:translateY(-5px);color:#ef632b}36.42857%{transform:translateY(0px);color:#2d3142}42.85714%{transform:translateY(0px);color:#2d3142}71.42857%{transform:translateY(0px);color:#2d3142}80.14286%{transform:translateY(0px);color:#2d3142}82.28571%{transform:translateY(-7px);color:#ef632b}84%{transform:translateY(-5px);color:#ef632b}85.71429%{transform:translateY(0px);color:#2d3142}}.sb-unit2{animation:sbLift2 14s cubic-bezier(.33,0,.15,1) infinite}
+@keyframes sbLift3{42.85714%{transform:translateY(0px);color:#2d3142}51.57143%{transform:translateY(0px);color:#2d3142}53.71429%{transform:translateY(-7px);color:#ef632b}55.42857%{transform:translateY(-5px);color:#ef632b}57.14286%{transform:translateY(0px);color:#2d3142}57.14286%{transform:translateY(0px);color:#2d3142}58.85714%{transform:translateY(-7px);color:#ef632b}60.85714%{transform:translateY(-5px);color:#ef632b}65%{transform:translateY(0px);color:#2d3142}71.42857%{transform:translateY(0px);color:#2d3142}}.sb-unit3{animation:sbLift3 14s cubic-bezier(.33,0,.15,1) infinite}
+      @media(prefers-reduced-motion:reduce){
+        .beam-frame *,.sb-figure,.rotor,.sb-pulse{animation:none!important}
+        .sb-pulse,.sb-cube{display:none}
+        .beam-frame{animation:none!important}.beam-frame.first{opacity:1}
+      }</style>
+    <rect width="900" height="420" fill="#fff"/>
+    <rect width="900" height="292" fill="#f5f5f5"/>
+    <rect width="900" height="292" fill="url(#sb-grid)"/>
+    <path d="M0 292H900" stroke="#dae0e6"/>
+    <rect y="414" width="900" height="6" fill="#e4e9ee"/>
+    <path d="M179 157H277" stroke="#c4cdd7" stroke-width="2" stroke-dasharray="3 6" stroke-linecap="round"/><path d="M401 157H499" stroke="#c4cdd7" stroke-width="2" stroke-dasharray="3 6" stroke-linecap="round"/>
+    <g transform="translate(339 201) scale(1)"><ellipse class="sb-pulse" style="--delay:0s" rx="61" ry="19" fill="none" stroke="#ef632b" stroke-width="2.5" opacity="0"/></g><g transform="translate(561 201) scale(1)"><ellipse class="sb-pulse" style="--delay:2s" rx="61" ry="19" fill="none" stroke="#ef632b" stroke-width="2.5" opacity="0"/></g><g transform="translate(339 201) scale(1)"><ellipse class="sb-pulse" style="--delay:4s" rx="61" ry="19" fill="none" stroke="#ef632b" stroke-width="2.5" opacity="0"/></g><g transform="translate(783 201) scale(1)"><ellipse class="sb-pulse" style="--delay:6s" rx="61" ry="19" fill="none" stroke="#ef632b" stroke-width="2.5" opacity="0"/></g><g transform="translate(339 201) scale(1)"><ellipse class="sb-pulse" style="--delay:8s" rx="61" ry="19" fill="none" stroke="#ef632b" stroke-width="2.5" opacity="0"/></g><g transform="translate(561 201) scale(1)"><ellipse class="sb-pulse" style="--delay:10s" rx="61" ry="19" fill="none" stroke="#ef632b" stroke-width="2.5" opacity="0"/></g><g transform="translate(117 201) scale(1)"><ellipse class="sb-pulse" style="--delay:12s" rx="61" ry="19" fill="none" stroke="#ef632b" stroke-width="2.5" opacity="0"/></g>
+    <g transform="translate(117 0)">
+        <g transform="translate(0 155) scale(1)">
+          <ellipse cy="46" cx="4" rx="70" ry="22" fill="url(#sb-shadow)"/>
+          <g class="sb-figure sb-unit0" color="#2d3142"><g stroke-linejoin="round" stroke="#273346" stroke-width="1.6">
+    <path d="M-49 16 -42 -52 -35 -55 48 -20 42 48 35 51Z" fill="#9daec2"/>
+    <path d="M-49 16 -42 -52 41 -17 35 51Z" fill="#1e2c40"/>
+    <g transform="matrix(1 .42 -.1 1 -37 -44)" stroke="none">
+      <rect width="73" height="55" rx="2" fill="#344860"/>
+      <path fill="#52657b" d="M0 0H73V10H0Z"/>
+      <g fill="#e7eef5"><circle cx="5" cy="5" r="1.25"/><circle cx="10" cy="5" r="1.25"/><circle cx="15" cy="5" r="1.25"/></g>
+      <path d="M10 21l6 5-6 5m10 0h9" fill="none" stroke="#ffe6c6" stroke-width="3" stroke-linecap="round"/><rect x="9" y="39" width="38" height="3" rx="1.5" fill="#abc2d8"/><rect x="51" y="39" width="8" height="3" rx="1.5" fill="#ff8852"/>
+    </g>
+    <path d="M-49 16 35 51 55 38 55 43 35 57 -49 21Z" fill="#8c9bb0"/>
+    <path d="M-49 16 35 51 55 38 41 32 35 46 -43 13Z" fill="#cad4df"/>
+  </g></g>
+        </g><text x="0" y="254" font-size="23" font-weight="600">Client</text>
+      </g><g transform="translate(339 0)">
+        <g transform="translate(0 155) scale(1)">
+          <ellipse cy="46" cx="4" rx="70" ry="22" fill="url(#sb-shadow)"/>
+          <g class="sb-figure sb-unit1" color="#2d3142"><g transform="translate(0 9)" stroke="#738399" stroke-width="1.3" stroke-linejoin="round">
+      <path fill="url(#sb-front)" d="M-51 0 0 25.5v17l-51 -25.5Z"/>
+      <path fill="url(#sb-side)" d="M51 0 0 25.5v17l51 -25.5Z"/>
+      <path fill="url(#sb-lid)" d="M-51 0 0 -25.5 51 0 0 25.5Z"/>
+      <path fill="none" stroke="#fff" opacity=".74" d="M-49 2 0 26.5 49 2"/>
+    </g><g transform="matrix(1 .5 0 1 -51 9)">
+    <rect x="5" y="5" width="41" height="9" rx="4.5" fill="#273346"/><rect x="9" y="8" width="14" height="3" rx="1.5" fill="#94a6bd"/><rect x="34" y="7" width="4" height="4" rx="2" fill="currentColor"/><rect x="40" y="7" width="3" height="4" rx="2" fill="#f8fafc"/></g>
+    <g transform="matrix(1 -.5 0 1 0 34.5)"><rect x="6" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="10" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="14" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="18" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="22" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="26" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="30" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="34" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="38" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="42" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/></g><g transform="translate(0 -15)" stroke="#738399" stroke-width="1.3" stroke-linejoin="round">
+      <path fill="url(#sb-front)" d="M-51 0 0 25.5v17l-51 -25.5Z"/>
+      <path fill="url(#sb-side)" d="M51 0 0 25.5v17l51 -25.5Z"/>
+      <path fill="url(#sb-lid)" d="M-51 0 0 -25.5 51 0 0 25.5Z"/>
+      <path fill="none" stroke="#fff" opacity=".74" d="M-49 2 0 26.5 49 2"/>
+    </g><g transform="matrix(1 .5 0 1 -51 -15)">
+    <rect x="5" y="5" width="41" height="9" rx="4.5" fill="#273346"/><rect x="9" y="8" width="14" height="3" rx="1.5" fill="#94a6bd"/><rect x="34" y="7" width="4" height="4" rx="2" fill="currentColor"/><rect x="40" y="7" width="3" height="4" rx="2" fill="#f8fafc"/></g>
+    <g transform="matrix(1 -.5 0 1 0 10.5)"><rect x="6" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="10" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="14" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="18" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="22" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="26" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="30" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="34" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="38" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="42" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/></g><g transform="translate(0 -39)" stroke="#738399" stroke-width="1.3" stroke-linejoin="round">
+      <path fill="url(#sb-front)" d="M-51 0 0 25.5v17l-51 -25.5Z"/>
+      <path fill="url(#sb-side)" d="M51 0 0 25.5v17l51 -25.5Z"/>
+      <path fill="url(#sb-lid)" d="M-51 0 0 -25.5 51 0 0 25.5Z"/>
+      <path fill="none" stroke="#fff" opacity=".74" d="M-49 2 0 26.5 49 2"/>
+    </g><g transform="matrix(1 .5 0 1 -51 -39)">
+    <rect x="5" y="5" width="41" height="9" rx="4.5" fill="#273346"/><rect x="9" y="8" width="14" height="3" rx="1.5" fill="#94a6bd"/><rect x="34" y="7" width="4" height="4" rx="2" fill="currentColor"/><rect x="40" y="7" width="3" height="4" rx="2" fill="#f8fafc"/></g>
+    <g transform="matrix(1 -.5 0 1 0 -13.5)"><rect x="6" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="10" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="14" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="18" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="22" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="26" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="30" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="34" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="38" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/><rect x="42" y="5" width="1.7" height="8" rx="4" fill="#6b7d95"/></g><g transform="matrix(1 .5 -1 .5 0 -39)"><g fill="#a2b1c3"><rect x="-14" y="-12" width="28" height="2" rx="1" fill="#9caab9"/><rect x="-14" y="-7" width="28" height="2" rx="1" fill="#9caab9"/><rect x="-14" y="-2" width="28" height="2" rx="1" fill="#9caab9"/><rect x="-14" y="3" width="28" height="2" rx="1" fill="#9caab9"/></g></g></g>
+        </g><text x="0" y="254" font-size="23" font-weight="600">API</text>
+      </g><g transform="translate(561 0)">
+        <g transform="translate(0 155) scale(1)">
+          <ellipse cy="46" cx="4" rx="70" ry="22" fill="url(#sb-shadow)"/>
+          <g class="sb-figure sb-unit2" color="#2d3142"><g transform="translate(0 14)" stroke="#738399" stroke-width="1.3" stroke-linejoin="round">
+      <path fill="url(#sb-front)" d="M-52 0 0 26v9l-52 -26Z"/>
+      <path fill="url(#sb-side)" d="M52 0 0 26v9l52 -26Z"/>
+      <path fill="url(#sb-lid)" d="M-52 0 0 -26 52 0 0 26Z"/>
+      <path fill="none" stroke="#fff" opacity=".74" d="M-50 2 0 27 50 2"/>
+    </g><g transform="translate(0 -10)" stroke="#273346" stroke-width="1.3" stroke-linejoin="round">
+      <path fill="currentColor" d="M-52 0 0 26v9l-52 -26Z"/>
+      <path fill="#273346" d="M52 0 0 26v9l52 -26Z"/>
+      <path fill="url(#sb-lid)" d="M-52 0 0 -26 52 0 0 26Z"/>
+      <path fill="none" stroke="#fff" opacity=".74" d="M-50 2 0 27 50 2"/>
+    </g><g transform="translate(0 -34)" stroke="#738399" stroke-width="1.3" stroke-linejoin="round">
+      <path fill="url(#sb-front)" d="M-52 0 0 26v9l-52 -26Z"/>
+      <path fill="url(#sb-side)" d="M52 0 0 26v9l52 -26Z"/>
+      <path fill="url(#sb-lid)" d="M-52 0 0 -26 52 0 0 26Z"/>
+      <path fill="none" stroke="#fff" opacity=".74" d="M-50 2 0 27 50 2"/>
+    </g><g transform="matrix(1 .5 -1 .5 0 -34)"><path d="M-1-19 -15 3h11v15L15-5H4l5-14Z" fill="currentColor"/></g></g>
+        </g><text x="0" y="254" font-size="23" font-weight="600">Cache</text>
+      </g><g transform="translate(783 0)">
+        <g transform="translate(0 155) scale(1)">
+          <ellipse cy="46" cx="4" rx="70" ry="22" fill="url(#sb-shadow)"/>
+          <g class="sb-figure sb-unit3" color="#2d3142"><g transform="translate(0 7)" stroke="#738399" stroke-width="1.3">
+    <path d="M-45 0v20a45 19 0 0 0 90 0V0Z" fill="url(#sb-steel)"/>
+    <ellipse rx="45" ry="19" fill="url(#sb-lid)"/>
+    <path d="M-44 2a44 19 0 0 0 88 0" stroke="white" opacity=".8" fill="none"/>
+    <g transform="translate(-30 22) skewY(12)" stroke="none"><rect x="0" y="0" width="11" height="4" rx="2" fill="currentColor"/><rect x="14" y="0" width="4" height="4" rx="2" fill="#273346"/></g>
+  </g><g transform="translate(0 -17)" stroke="#738399" stroke-width="1.3">
+    <path d="M-45 0v20a45 19 0 0 0 90 0V0Z" fill="url(#sb-steel)"/>
+    <ellipse rx="45" ry="19" fill="url(#sb-lid)"/>
+    <path d="M-44 2a44 19 0 0 0 88 0" stroke="white" opacity=".8" fill="none"/>
+    <g transform="translate(-30 22) skewY(12)" stroke="none"><rect x="0" y="0" width="11" height="4" rx="2" fill="currentColor"/><rect x="14" y="0" width="4" height="4" rx="2" fill="#273346"/></g>
+  </g><g transform="translate(0 -41)" stroke="#738399" stroke-width="1.3">
+    <path d="M-45 0v20a45 19 0 0 0 90 0V0Z" fill="url(#sb-steel)"/>
+    <ellipse rx="45" ry="19" fill="url(#sb-lid)"/>
+    <path d="M-44 2a44 19 0 0 0 88 0" stroke="white" opacity=".8" fill="none"/>
+    <g transform="translate(-30 22) skewY(12)" stroke="none"><rect x="0" y="0" width="11" height="4" rx="2" fill="currentColor"/><rect x="14" y="0" width="4" height="4" rx="2" fill="#273346"/></g>
+  </g><ellipse cy="-41" rx="32" ry="12" fill="#d8e2eb" stroke="#bac6d4"/><ellipse cy="-39" rx="30" ry="10" fill="url(#sb-lid)"/></g>
+        </g><text x="0" y="254" font-size="23" font-weight="600">Database</text>
+      </g>
+    <g class="beam-frame first" opacity="1" style="--delay:0s">
+        <g class="sb-rail">
+          <path d="M179 157H273" fill="none" stroke="#bf4520" stroke-width="3"  marker-end="url(#sb-tip)"/>
+          <path class="sb-ink" d="M179 157H273" fill="none" stroke="#ef632b" stroke-width="3.5" pathLength="1000" stroke-dasharray="1000 1000" />
+        <g class="sb-cube" style="offset-path:path('M179 157H273')" opacity="0">
+          <path d="M0-12 11-6V6L0 12-11 6V-6Z" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M0-12 11-6 0 0-11-6Z" fill="#ffac63"/>
+          <path d="M-11-6 0 0V12L-11 6Z" fill="#f66022"/>
+          <path d="M11-6 0 0V12L11 6Z" fill="#bd3b10"/>
+        </g>
+        </g>
+        <g text-anchor="start">
+      <text x="37" y="368" font-size="43" font-weight="700">01</text><text x="106" y="365" font-size="20" fill="#596d84" font-weight="500">/ 07</text>
+      <path d="M168 319v67" stroke="#d5dce4" stroke-width="1.5"/>
+      <g class="sb-label">
+        <text x="195" y="328" font-size="19" fill="#bf4520" font-weight="600">Client  →  API</text>
+        <text x="195" y="375" font-size="31" font-weight="650">GET /products/42</text>
+      </g>
+    </g>
+        <rect y="414" width="128.57143" height="6" fill="#bf4520"/>
+      </g><g class="beam-frame" opacity="0" style="--delay:2s">
+        <g class="sb-rail">
+          <path d="M401 157H495" fill="none" stroke="#bf4520" stroke-width="3"  marker-end="url(#sb-tip)"/>
+          <path class="sb-ink" d="M401 157H495" fill="none" stroke="#ef632b" stroke-width="3.5" pathLength="1000" stroke-dasharray="1000 1000" />
+        <g class="sb-cube" style="offset-path:path('M401 157H495')" opacity="0">
+          <path d="M0-12 11-6V6L0 12-11 6V-6Z" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M0-12 11-6 0 0-11-6Z" fill="#ffac63"/>
+          <path d="M-11-6 0 0V12L-11 6Z" fill="#f66022"/>
+          <path d="M11-6 0 0V12L11 6Z" fill="#bd3b10"/>
+        </g>
+        </g>
+        <g text-anchor="start">
+      <text x="37" y="368" font-size="43" font-weight="700">02</text><text x="106" y="365" font-size="20" fill="#596d84" font-weight="500">/ 07</text>
+      <path d="M168 319v67" stroke="#d5dce4" stroke-width="1.5"/>
+      <g class="sb-label">
+        <text x="195" y="328" font-size="19" fill="#bf4520" font-weight="600">API  →  Cache</text>
+        <text x="195" y="375" font-size="31" font-weight="650">Look up product</text>
+      </g>
+    </g>
+        <rect y="414" width="257.14286" height="6" fill="#bf4520"/>
+      </g><g class="beam-frame" opacity="0" style="--delay:4s">
+        <g class="sb-rail">
+          <path d="M499 157H405" fill="none" stroke="#bf4520" stroke-width="3" stroke-dasharray="6 6" marker-end="url(#sb-tip)"/>
+          <path class="sb-ink" d="M499 157H405" fill="none" stroke="#ef632b" stroke-width="3.5" pathLength="1000" stroke-dasharray="1000 1000" stroke-opacity=".24"/>
+        <g class="sb-cube" style="offset-path:path('M499 157H405')" opacity="0">
+          <path d="M0-12 11-6V6L0 12-11 6V-6Z" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M0-12 11-6 0 0-11-6Z" fill="#ffac63"/>
+          <path d="M-11-6 0 0V12L-11 6Z" fill="#f66022"/>
+          <path d="M11-6 0 0V12L11 6Z" fill="#bd3b10"/>
+        </g>
+        </g>
+        <g text-anchor="start">
+      <text x="37" y="368" font-size="43" font-weight="700">03</text><text x="106" y="365" font-size="20" fill="#596d84" font-weight="500">/ 07</text>
+      <path d="M168 319v67" stroke="#d5dce4" stroke-width="1.5"/>
+      <g class="sb-label">
+        <text x="195" y="328" font-size="19" fill="#bf4520" font-weight="600">Cache  →  API</text>
+        <text x="195" y="375" font-size="31" font-weight="650">Cache miss</text>
+      </g>
+    </g>
+        <rect y="414" width="385.71429" height="6" fill="#bf4520"/>
+      </g><g class="beam-frame" opacity="0" style="--delay:6s">
+        <g class="sb-rail">
+          <path d="M339 89C339 16 783 16 783 89" fill="none" stroke="#bf4520" stroke-width="3"  marker-end="url(#sb-tip)"/>
+          <path class="sb-ink" d="M339 89C339 16 783 16 783 89" fill="none" stroke="#ef632b" stroke-width="3.5" pathLength="1000" stroke-dasharray="1000 1000" />
+        <g class="sb-cube" style="offset-path:path('M339 89C339 16 783 16 783 89')" opacity="0">
+          <path d="M0-12 11-6V6L0 12-11 6V-6Z" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M0-12 11-6 0 0-11-6Z" fill="#ffac63"/>
+          <path d="M-11-6 0 0V12L-11 6Z" fill="#f66022"/>
+          <path d="M11-6 0 0V12L11 6Z" fill="#bd3b10"/>
+        </g>
+        </g>
+        <g text-anchor="start">
+      <text x="37" y="368" font-size="43" font-weight="700">04</text><text x="106" y="365" font-size="20" fill="#596d84" font-weight="500">/ 07</text>
+      <path d="M168 319v67" stroke="#d5dce4" stroke-width="1.5"/>
+      <g class="sb-label">
+        <text x="195" y="328" font-size="19" fill="#bf4520" font-weight="600">API  →  Database</text>
+        <text x="195" y="375" font-size="31" font-weight="650">Fetch product</text>
+      </g>
+    </g>
+        <rect y="414" width="514.28571" height="6" fill="#bf4520"/>
+      </g><g class="beam-frame" opacity="0" style="--delay:8s">
+        <g class="sb-rail">
+          <path d="M783 89C783 16 339 16 339 89" fill="none" stroke="#bf4520" stroke-width="3" stroke-dasharray="6 6" marker-end="url(#sb-tip)"/>
+          <path class="sb-ink" d="M783 89C783 16 339 16 339 89" fill="none" stroke="#ef632b" stroke-width="3.5" pathLength="1000" stroke-dasharray="1000 1000" stroke-opacity=".24"/>
+        <g class="sb-cube" style="offset-path:path('M783 89C783 16 339 16 339 89')" opacity="0">
+          <path d="M0-12 11-6V6L0 12-11 6V-6Z" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M0-12 11-6 0 0-11-6Z" fill="#ffac63"/>
+          <path d="M-11-6 0 0V12L-11 6Z" fill="#f66022"/>
+          <path d="M11-6 0 0V12L11 6Z" fill="#bd3b10"/>
+        </g>
+        </g>
+        <g text-anchor="start">
+      <text x="37" y="368" font-size="43" font-weight="700">05</text><text x="106" y="365" font-size="20" fill="#596d84" font-weight="500">/ 07</text>
+      <path d="M168 319v67" stroke="#d5dce4" stroke-width="1.5"/>
+      <g class="sb-label">
+        <text x="195" y="328" font-size="19" fill="#bf4520" font-weight="600">Database  →  API</text>
+        <text x="195" y="375" font-size="31" font-weight="650">Product details</text>
+      </g>
+    </g>
+        <rect y="414" width="642.85714" height="6" fill="#bf4520"/>
+      </g><g class="beam-frame" opacity="0" style="--delay:10s">
+        <g class="sb-rail">
+          <path d="M401 157H495" fill="none" stroke="#bf4520" stroke-width="3"  marker-end="url(#sb-tip)"/>
+          <path class="sb-ink" d="M401 157H495" fill="none" stroke="#ef632b" stroke-width="3.5" pathLength="1000" stroke-dasharray="1000 1000" />
+        <g class="sb-cube" style="offset-path:path('M401 157H495')" opacity="0">
+          <path d="M0-12 11-6V6L0 12-11 6V-6Z" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M0-12 11-6 0 0-11-6Z" fill="#ffac63"/>
+          <path d="M-11-6 0 0V12L-11 6Z" fill="#f66022"/>
+          <path d="M11-6 0 0V12L11 6Z" fill="#bd3b10"/>
+        </g>
+        </g>
+        <g text-anchor="start">
+      <text x="37" y="368" font-size="43" font-weight="700">06</text><text x="106" y="365" font-size="20" fill="#596d84" font-weight="500">/ 07</text>
+      <path d="M168 319v67" stroke="#d5dce4" stroke-width="1.5"/>
+      <g class="sb-label">
+        <text x="195" y="328" font-size="19" fill="#bf4520" font-weight="600">API  →  Cache</text>
+        <text x="195" y="375" font-size="31" font-weight="650">Store for 60s</text>
+      </g>
+    </g>
+        <rect y="414" width="771.42857" height="6" fill="#bf4520"/>
+      </g><g class="beam-frame" opacity="0" style="--delay:12s">
+        <g class="sb-rail">
+          <path d="M277 157H183" fill="none" stroke="#bf4520" stroke-width="3" stroke-dasharray="6 6" marker-end="url(#sb-tip)"/>
+          <path class="sb-ink" d="M277 157H183" fill="none" stroke="#ef632b" stroke-width="3.5" pathLength="1000" stroke-dasharray="1000 1000" stroke-opacity=".24"/>
+        <g class="sb-cube" style="offset-path:path('M277 157H183')" opacity="0">
+          <path d="M0-12 11-6V6L0 12-11 6V-6Z" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M0-12 11-6 0 0-11-6Z" fill="#ffac63"/>
+          <path d="M-11-6 0 0V12L-11 6Z" fill="#f66022"/>
+          <path d="M11-6 0 0V12L11 6Z" fill="#bd3b10"/>
+        </g>
+        </g>
+        <g text-anchor="start">
+      <text x="37" y="368" font-size="43" font-weight="700">07</text><text x="106" y="365" font-size="20" fill="#596d84" font-weight="500">/ 07</text>
+      <path d="M168 319v67" stroke="#d5dce4" stroke-width="1.5"/>
+      <g class="sb-label">
+        <text x="195" y="328" font-size="19" fill="#bf4520" font-weight="600">API  →  Client</text>
+        <text x="195" y="375" font-size="31" font-weight="650">200 OK</text>
+      </g>
+    </g>
+        <rect y="414" width="900" height="6" fill="#bf4520"/>
+      </g>
+    <path d="M128.57143 414v6M257.14286 414v6M385.71429 414v6M514.28571 414v6M642.85714 414v6M771.42857 414v6" stroke="white" stroke-width="1.5"/>
+  </svg>

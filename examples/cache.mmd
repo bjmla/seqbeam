@@ -1,0 +1,8 @@
+sequenceDiagram
+    Client->>API: GET /products/42
+    API->>Cache: Look up product
+    Cache-->>API: Cache miss
+    API->>Database: Fetch product
+    Database-->>API: Product details
+    API->>Cache: Store for 60s
+    API-->>Client: 200 OK
