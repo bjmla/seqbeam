@@ -41,6 +41,7 @@
   function report() {
     if (!result) return;
     const kinds={
+      snapshot:['Bundled example inferred from source. Generate to read the latest files.','内置示例，根据指定版本的源码推断。点「生成动画」读取最新文件。'],
       example:['Illustrative example · details assumed.','主题示例，具体步骤为预设假设。'],
       rules:['Inferred from your description. Check direction and order.','已按文字推断，请核对方向和顺序。'],
       diagram:['From a sequence in the README.','来自 README 中已有的时序图。'],
@@ -52,7 +53,7 @@
       model:['AI draft. Confirm inferred steps and references.','AI 草稿，请检查推断步骤和引用。']
     };
     $('report').hidden=false;
-    $('origin').textContent=result.repo || t('Generated sequence','已生成动画');
+    $('origin').textContent=result.repo ? result.repo+(result.revision?' @ '+result.revision.slice(0,7):'') : t('Generated sequence','已生成动画');
     $('notice').textContent=t(...kinds[result.kind])+(result.files?t(' Sampled '+result.files.length+' files.',' 已读取 '+result.files.length+' 个文件。'):'')
       +(result.partial?t(' Some files were unavailable.',' 部分目录或文件未能读取。'):'');
     $('proof').hidden=!result.repo;
@@ -99,7 +100,18 @@
   }
   $('repoMode').onclick=()=>switchMode('repo');
   $('proseMode').onclick=()=>switchMode('prose');
-  $('language').addEventListener('click',refresh);
+  $('language').addEventListener('click',()=>{
+    examples.express=Repository.expressDemo(zh).source;
+    // A manual edit clears result, so changing language never overwrites work.
+    if(result?.kind==='snapshot' && !job) {
+      const saved=position;
+      result=Repository.expressDemo(zh);
+      source.value=result.source;
+      load();
+      draw(saved);
+    }
+    refresh();
+  });
   $('engine').onchange=()=>{stop(); refresh();};
   $('try').onclick=()=>{stop(); field().value=sample(); field().focus();};
   $('cancel').onclick=stop;
@@ -159,10 +171,25 @@
       feedback(t(...(Object.hasOwn(errors,code)?errors[code]:repoMode()?errors.network:errors.invalid)),true);
     } finally {clearTimeout(timer);}
   };
-  // A demo link can prefill this public example. Only Generate starts a fetch.
-  if(location.hash==='#github'){
+  // Register the same example for the picker and the README shortcut.
+  // Only an explicit submission starts a fetch.
+  examples.express=Repository.expressDemo(zh).source;
+  $('example').add(new Option('Express · GitHub','express'),$('example').querySelector('[value="custom"]'));
+  function showDemo(){
     mode='repo';
     $('repo').value=sample();
+    result=Repository.expressDemo(zh);
+    $('proof').open=false;
+  }
+  $('example').addEventListener('change',()=>{
+    if($('example').value==='express'){
+      showDemo();
+      refresh();
+    }
+  });
+  if(location.hash==='#github'){
+    replace(examples.express,'express');
+    showDemo();
   }
   refresh();
 })();

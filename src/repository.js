@@ -355,7 +355,23 @@
     if (enhance) return done(await enhance({repo,files:ordered,hint:result?.source},signal));
     return done(result);
   }
-  const api={inspect,address,documented,imports,infer,usage};
+  // The bundled demo is a fixed snapshot. It never participates in inference.
+  function expressDemo(zh=false) {
+    const repo='expressjs/express';
+    const revision='43fca52d28a422c8be48fd489cbd4f2d6152bab6';
+    const steps=[
+      ['App','HTTP','Create HTTP server','创建 HTTP 服务器',599],
+      ['HTTP','HTTP','Listen for connections','监听连接',605],
+      ['HTTP','App','Pass incoming request to app','把请求交给应用',38,'lib/express.js'],
+      ['App','App','Link request and response','关联请求和响应',166],
+      ['App','Router','Dispatch through router','将请求交给路由',177]
+    ];
+    return draft(steps.map(([from,to,en,cn,line,path='lib/application.js'])=>({
+      from,to,text:zh?cn:en,
+      ref:{path,line,href:'https://github.com/'+repo+'/blob/'+revision+'/'+path+'#L'+line}
+    })),'snapshot',{repo,revision});
+  }
+  const api={inspect,address,documented,imports,infer,usage,expressDemo};
   if(typeof module==='object') module.exports=api;
   else root.Repository=api;
 })(globalThis);
