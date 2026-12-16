@@ -2,9 +2,11 @@
 
 **Turn a description or a public GitHub repository into an editable SVG animation.** Follow a request across services, check the source behind each step, and export a looping image for your README.
 
-**[Open the editor](https://bjmla.github.io/seqbeam/)** · [Try Express](https://bjmla.github.io/seqbeam/#github) · [AI tool call](https://bjmla.github.io/seqbeam/#agent) · [简体中文](README.zh-CN.md) · [MIT](LICENSE)
+**[Watch Express in 5 steps](https://bjmla.github.io/seqbeam/#github)** · [Open the editor](https://bjmla.github.io/seqbeam/) · [AI tool call](https://bjmla.github.io/seqbeam/#agent) · [简体中文](README.zh-CN.md) · [MIT](LICENSE)
 
-Paste a GitHub URL and follow the path from public files to a finished SVG. Seqbeam generated this preview from the diagram in this README.
+Where does Express hand off a request to the router? [Open the demo](https://bjmla.github.io/seqbeam/#github), expand **Check sources** and jump to step 5. The demo plays immediately and links to [the exact call](https://github.com/expressjs/express/blob/43fca52d28a422c8be48fd489cbd4f2d6152bab6/lib/application.js#L177). Paste your own public repository URL and click **Generate** to analyze it.
+
+Seqbeam generated this animation of its own workflow from the diagram below.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="examples/seqbeam-still.svg">
@@ -25,6 +27,8 @@ sequenceDiagram
     Renderer-->>User: Download the animated SVG
 ```
 </details>
+
+If a step looks wrong, [report the first mismatch](https://github.com/bjmla/seqbeam/issues/new) with a public example, the step number and what you expected. Remove private names and credentials.
 
 ## Try it locally
 

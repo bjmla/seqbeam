@@ -2,9 +2,11 @@
 
 写几句话，或粘贴一个公开 GitHub 仓库地址，生成可编辑、可逐步回放的流程动画。检查源码依据，修改步骤，再导出循环播放的 SVG。
 
-**[在线生成动画](https://bjmla.github.io/seqbeam/)** · [用 Express 试一下](https://bjmla.github.io/seqbeam/#github) · [中文下单流程](https://bjmla.github.io/seqbeam/#order) · [English](README.md) · [MIT](LICENSE)
+**[五步看懂 Express 请求分发](https://bjmla.github.io/seqbeam/#github)** · [在线生成动画](https://bjmla.github.io/seqbeam/) · [中文下单流程](https://bjmla.github.io/seqbeam/#order) · [English](README.md) · [MIT](LICENSE)
 
-从粘贴仓库地址到下载动画，下面这张图展示了整个过程。它由 Seqbeam 读取本文中的时序图生成。
+Express 在哪一行把请求交给路由？[打开演示](https://bjmla.github.io/seqbeam/#github)即可播放，展开「查看每一步的依据」，点击第 5 步旁的文件名就能看到[对应的调用](https://github.com/expressjs/express/blob/43fca52d28a422c8be48fd489cbd4f2d6152bab6/lib/application.js#L177)。换成你自己的公开仓库地址，点「生成动画」即可重新分析。
+
+下面是 Seqbeam 读取本文时序图生成的动画，展示了从输入仓库地址到导出 SVG 的全过程。
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="examples/seqbeam-zh-still.svg">
@@ -26,6 +28,8 @@ sequenceDiagram
 ```
 
 </details>
+
+哪一步与实际流程不符？欢迎[反馈第一处偏差](https://github.com/bjmla/seqbeam/issues/new)，附上公开示例、步骤编号和预期行为。请先移除私人信息和密钥。
 
 ## 第一次试用
 
